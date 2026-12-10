@@ -1,0 +1,14 @@
+{
+  "name": "death-heatmap",
+  "version": "1.0.0",
+  "description": "A browser platformer with five levels, a design document, and playtest telemetry that shows where players die.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "playtest": "node tools/playtest.mjs",
+    "heatmaps": "node tools/heatmaps.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "node tools/serve.mjs"
+  }
+}

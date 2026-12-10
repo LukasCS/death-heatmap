@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Death Heatmap: playtest report</title>
+    <style>
+      body { margin: 0; background: #0d0f16; color: #d8dbe4; font: 15px/1.45 system-ui, sans-serif; }
+      main { max-width: 1100px; margin: 0 auto; padding: 16px 10px 40px; }
+      h1 { font-size: 22px; margin: 0 0 6px; }
+      h2 { font-size: 18px; margin: 28px 0 6px; }
+      p { color: #a9aebb; margin: 6px 0; }
+      table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 14px; }
+      th, td { border-bottom: 1px solid #2a3042; padding: 4px 6px; text-align: left; }
+      td.n { text-align: right; font-variant-numeric: tabular-nums; }
+      tr.shipped td { color: #fff; font-weight: 600; }
+      img { width: 100%; image-rendering: pixelated; border-radius: 3px; margin: 4px 0 10px; display: block; }
+      .cap { font-size: 13px; color: #8f95a3; margin: 0; }
+      a { color: #8cc8ff; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Playtest report</h1>
+      <p>
+        Every number on this page comes from simulated playtesters (40 bots, 10 attempts each, 400 attempts per level
+        version), not from people. How the bots work is in the README. Bold rows are the versions the game ships.
+        Both pictures of a level use the same colour scale. <a href="index.html">Play the game</a>.
+      </p>
+      <div id="out">Loading telemetry/summary.json ...</div>
+    </main>
+    <script type="module">
+      import { SHIPPED } from './src/levels.js';
+      const pct = (v) => (v * 100).toFixed(1) + '%';
+      const out = document.getElementById('out');
+      try {
+        const rows = await (await fetch('telemetry/summary.json')).json();
+        const ids = [...new Set(SHIPPED.map((s) => s.id))];
+        let html = '';
+        for (const id of ids) {
+          const list = rows.filter((r) => r.level === id);
+          const ship = SHIPPED.find((s) => s.id === id);
+          html += `<h2>${list[0].name} (${id})</h2><table><tr><th>Version</th><th class="n">All</th><th class="n">Newcomer</th><th class="n">Regular</th><th class="n">Expert</th><th>Busiest spot (3x3 tiles)</th></tr>`;
+          for (const r of list) {
+            const h = r.hotSpots[0];
+            const total = Object.values(r.causes).reduce((a, b) => a + b, 0);
+            const spot = h ? `tiles ${h.tx0} to ${h.tx1}: ${h.deaths} of ${total} deaths (${Object.keys(h.causes).join(', ')})` : 'no deaths';
+            html += `<tr class="${r.version === ship.version ? 'shipped' : ''}"><td>v${r.version}</td><td class="n">${pct(r.completion)}</td><td class="n">${pct(r.byProfile.newcomer)}</td><td class="n">${pct(r.byProfile.regular)}</td><td class="n">${pct(r.byProfile.expert)}</td><td>${spot}</td></tr>`;
+          }
+          html += '</table>';
+          for (const r of list) {
+            html += `<p class="cap">${id} version ${r.version}: completion ${pct(r.completion)}</p><img alt="${id} v${r.version} death heatmap" src="heatmaps/${id}-v${r.version}.png">`;
+          }
+        }
+        out.innerHTML = html;
+      } catch (e) {
+        out.textContent = 'Could not load telemetry/summary.json. Open this page through a web server (npm run serve).';
+      }
+    </script>
+  </body>
+</html>

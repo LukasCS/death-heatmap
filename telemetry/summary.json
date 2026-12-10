@@ -1,0 +1,641 @@
+[
+  {
+    "level": "L1",
+    "version": 1,
+    "name": "First Steps",
+    "attempts": 400,
+    "completion": 0.388,
+    "byProfile": {
+      "newcomer": 0.244,
+      "regular": 0.388,
+      "expert": 0.675
+    },
+    "medianFinishSeconds": 10.1,
+    "causes": {
+      "spike": 88,
+      "pit": 157
+    },
+    "hotSpots": [
+      {
+        "tx0": 48,
+        "tx1": 50,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 123,
+        "causes": {
+          "pit": 123
+        }
+      },
+      {
+        "tx0": 81,
+        "tx1": 83,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 51,
+        "causes": {
+          "spike": 51
+        }
+      },
+      {
+        "tx0": 33,
+        "tx1": 35,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 19,
+        "causes": {
+          "pit": 19
+        }
+      }
+    ]
+  },
+  {
+    "level": "L1",
+    "version": 2,
+    "name": "First Steps",
+    "attempts": 400,
+    "completion": 0.708,
+    "byProfile": {
+      "newcomer": 0.4,
+      "regular": 0.869,
+      "expert": 1
+    },
+    "medianFinishSeconds": 10.1,
+    "causes": {
+      "spike": 51,
+      "pit": 66
+    },
+    "hotSpots": [
+      {
+        "tx0": 57,
+        "tx1": 59,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 28,
+        "causes": {
+          "pit": 28
+        }
+      },
+      {
+        "tx0": 33,
+        "tx1": 35,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 17,
+        "causes": {
+          "pit": 17
+        }
+      },
+      {
+        "tx0": 9,
+        "tx1": 11,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 16,
+        "causes": {
+          "spike": 16
+        }
+      }
+    ]
+  },
+  {
+    "level": "L1",
+    "version": 3,
+    "name": "First Steps",
+    "attempts": 400,
+    "completion": 0.682,
+    "byProfile": {
+      "newcomer": 0.35,
+      "regular": 0.856,
+      "expert": 1
+    },
+    "medianFinishSeconds": 10.2,
+    "causes": {
+      "pit": 71,
+      "spike": 56
+    },
+    "hotSpots": [
+      {
+        "tx0": 57,
+        "tx1": 59,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 32,
+        "causes": {
+          "pit": 32
+        }
+      },
+      {
+        "tx0": 9,
+        "tx1": 11,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 22,
+        "causes": {
+          "spike": 22
+        }
+      },
+      {
+        "tx0": 39,
+        "tx1": 41,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 20,
+        "causes": {
+          "spike": 20
+        }
+      }
+    ]
+  },
+  {
+    "level": "L2",
+    "version": 1,
+    "name": "Saw Yard",
+    "attempts": 400,
+    "completion": 0.2,
+    "byProfile": {
+      "newcomer": 0.006,
+      "regular": 0.231,
+      "expert": 0.525
+    },
+    "medianFinishSeconds": 11.6,
+    "causes": {
+      "saw": 267,
+      "pit": 51,
+      "spike": 2
+    },
+    "hotSpots": [
+      {
+        "tx0": 24,
+        "tx1": 26,
+        "ty0": 6,
+        "ty1": 8,
+        "deaths": 100,
+        "causes": {
+          "saw": 100
+        }
+      },
+      {
+        "tx0": 24,
+        "tx1": 26,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 85,
+        "causes": {
+          "saw": 85
+        }
+      },
+      {
+        "tx0": 27,
+        "tx1": 29,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 49,
+        "causes": {
+          "pit": 49
+        }
+      }
+    ]
+  },
+  {
+    "level": "L2",
+    "version": 2,
+    "name": "Saw Yard",
+    "attempts": 400,
+    "completion": 0.23,
+    "byProfile": {
+      "newcomer": 0.044,
+      "regular": 0.231,
+      "expert": 0.6
+    },
+    "medianFinishSeconds": 11.6,
+    "causes": {
+      "saw": 228,
+      "pit": 79,
+      "spike": 1
+    },
+    "hotSpots": [
+      {
+        "tx0": 24,
+        "tx1": 26,
+        "ty0": 6,
+        "ty1": 8,
+        "deaths": 128,
+        "causes": {
+          "saw": 128
+        }
+      },
+      {
+        "tx0": 27,
+        "tx1": 29,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 78,
+        "causes": {
+          "pit": 78
+        }
+      },
+      {
+        "tx0": 51,
+        "tx1": 53,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 45,
+        "causes": {
+          "saw": 45
+        }
+      }
+    ]
+  },
+  {
+    "level": "L2",
+    "version": 3,
+    "name": "Saw Yard",
+    "attempts": 400,
+    "completion": 0.32,
+    "byProfile": {
+      "newcomer": 0.075,
+      "regular": 0.356,
+      "expert": 0.738
+    },
+    "medianFinishSeconds": 11.6,
+    "causes": {
+      "spike": 6,
+      "saw": 257,
+      "pit": 9
+    },
+    "hotSpots": [
+      {
+        "tx0": 51,
+        "tx1": 53,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 71,
+        "causes": {
+          "saw": 71
+        }
+      },
+      {
+        "tx0": 18,
+        "tx1": 20,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 68,
+        "causes": {
+          "saw": 68
+        }
+      },
+      {
+        "tx0": 36,
+        "tx1": 38,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 43,
+        "causes": {
+          "saw": 43
+        }
+      }
+    ]
+  },
+  {
+    "level": "L2",
+    "version": 4,
+    "name": "Saw Yard",
+    "attempts": 400,
+    "completion": 0.367,
+    "byProfile": {
+      "newcomer": 0.175,
+      "regular": 0.412,
+      "expert": 0.662
+    },
+    "medianFinishSeconds": 11.5,
+    "causes": {
+      "saw": 232,
+      "pit": 18,
+      "spike": 3
+    },
+    "hotSpots": [
+      {
+        "tx0": 51,
+        "tx1": 53,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 79,
+        "causes": {
+          "saw": 79
+        }
+      },
+      {
+        "tx0": 36,
+        "tx1": 38,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 45,
+        "causes": {
+          "saw": 45
+        }
+      },
+      {
+        "tx0": 60,
+        "tx1": 62,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 33,
+        "causes": {
+          "saw": 33
+        }
+      }
+    ]
+  },
+  {
+    "level": "L3",
+    "version": 1,
+    "name": "Down the Well",
+    "attempts": 400,
+    "completion": 0.598,
+    "byProfile": {
+      "newcomer": 0.487,
+      "regular": 0.606,
+      "expert": 0.8
+    },
+    "medianFinishSeconds": 7,
+    "causes": {
+      "spike": 161
+    },
+    "hotSpots": [
+      {
+        "tx0": 57,
+        "tx1": 59,
+        "ty0": 30,
+        "ty1": 32,
+        "deaths": 145,
+        "causes": {
+          "spike": 145
+        }
+      },
+      {
+        "tx0": 54,
+        "tx1": 56,
+        "ty0": 30,
+        "ty1": 32,
+        "deaths": 16,
+        "causes": {
+          "spike": 16
+        }
+      }
+    ]
+  },
+  {
+    "level": "L3",
+    "version": 2,
+    "name": "Down the Well",
+    "attempts": 400,
+    "completion": 0.958,
+    "byProfile": {
+      "newcomer": 0.919,
+      "regular": 0.975,
+      "expert": 1
+    },
+    "medianFinishSeconds": 7,
+    "causes": {
+      "spike": 17
+    },
+    "hotSpots": [
+      {
+        "tx0": 60,
+        "tx1": 62,
+        "ty0": 30,
+        "ty1": 32,
+        "deaths": 17,
+        "causes": {
+          "spike": 17
+        }
+      }
+    ]
+  },
+  {
+    "level": "L3",
+    "version": 3,
+    "name": "Down the Well",
+    "attempts": 400,
+    "completion": 0.953,
+    "byProfile": {
+      "newcomer": 0.9,
+      "regular": 0.981,
+      "expert": 1
+    },
+    "medianFinishSeconds": 7,
+    "causes": {
+      "spike": 19
+    },
+    "hotSpots": [
+      {
+        "tx0": 57,
+        "tx1": 59,
+        "ty0": 30,
+        "ty1": 32,
+        "deaths": 19,
+        "causes": {
+          "spike": 19
+        }
+      }
+    ]
+  },
+  {
+    "level": "L4",
+    "version": 1,
+    "name": "Low Ceiling",
+    "attempts": 400,
+    "completion": 0.193,
+    "byProfile": {
+      "newcomer": 0.094,
+      "regular": 0.144,
+      "expert": 0.487
+    },
+    "medianFinishSeconds": 10.1,
+    "causes": {
+      "spike": 310,
+      "pit": 13
+    },
+    "hotSpots": [
+      {
+        "tx0": 45,
+        "tx1": 47,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 291,
+        "causes": {
+          "spike": 291
+        }
+      },
+      {
+        "tx0": 15,
+        "tx1": 17,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 18,
+        "causes": {
+          "spike": 18
+        }
+      },
+      {
+        "tx0": 30,
+        "tx1": 32,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 11,
+        "causes": {
+          "pit": 11
+        }
+      }
+    ]
+  },
+  {
+    "level": "L4",
+    "version": 2,
+    "name": "Low Ceiling",
+    "attempts": 400,
+    "completion": 0.502,
+    "byProfile": {
+      "newcomer": 0.256,
+      "regular": 0.575,
+      "expert": 0.85
+    },
+    "medianFinishSeconds": 10.1,
+    "causes": {
+      "spike": 174,
+      "pit": 25
+    },
+    "hotSpots": [
+      {
+        "tx0": 45,
+        "tx1": 47,
+        "ty0": 6,
+        "ty1": 8,
+        "deaths": 85,
+        "causes": {
+          "spike": 85
+        }
+      },
+      {
+        "tx0": 45,
+        "tx1": 47,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 69,
+        "causes": {
+          "spike": 69
+        }
+      },
+      {
+        "tx0": 30,
+        "tx1": 32,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 16,
+        "causes": {
+          "pit": 16
+        }
+      }
+    ]
+  },
+  {
+    "level": "L5",
+    "version": 1,
+    "name": "Final Run",
+    "attempts": 400,
+    "completion": 0.18,
+    "byProfile": {
+      "newcomer": 0.037,
+      "regular": 0.144,
+      "expert": 0.537
+    },
+    "medianFinishSeconds": 13.5,
+    "causes": {
+      "spike": 233,
+      "saw": 56,
+      "pit": 39
+    },
+    "hotSpots": [
+      {
+        "tx0": 51,
+        "tx1": 53,
+        "ty0": 6,
+        "ty1": 8,
+        "deaths": 77,
+        "causes": {
+          "spike": 77
+        }
+      },
+      {
+        "tx0": 75,
+        "tx1": 77,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 58,
+        "causes": {
+          "spike": 58
+        }
+      },
+      {
+        "tx0": 51,
+        "tx1": 53,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 48,
+        "causes": {
+          "spike": 48
+        }
+      }
+    ]
+  },
+  {
+    "level": "L5",
+    "version": 2,
+    "name": "Final Run",
+    "attempts": 400,
+    "completion": 0.37,
+    "byProfile": {
+      "newcomer": 0.119,
+      "regular": 0.381,
+      "expert": 0.85
+    },
+    "medianFinishSeconds": 13.5,
+    "causes": {
+      "saw": 113,
+      "pit": 69,
+      "spike": 70
+    },
+    "hotSpots": [
+      {
+        "tx0": 66,
+        "tx1": 68,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 49,
+        "causes": {
+          "saw": 49
+        }
+      },
+      {
+        "tx0": 114,
+        "tx1": 116,
+        "ty0": 9,
+        "ty1": 11,
+        "deaths": 32,
+        "causes": {
+          "spike": 32
+        }
+      },
+      {
+        "tx0": 69,
+        "tx1": 71,
+        "ty0": 15,
+        "ty1": 17,
+        "deaths": 29,
+        "causes": {
+          "pit": 29
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Death Heatmap</title>
+    <style>
+      body { margin: 0; background: #0d0f16; color: #d8dbe4; font: 15px/1.4 system-ui, sans-serif; }
+      main { max-width: 980px; margin: 0 auto; padding: 16px 10px; }
+      h1 { font-size: 22px; margin: 0 0 4px; }
+      canvas { display: block; width: 100%; image-rendering: pixelated; background: #161a26; border-radius: 4px; }
+      .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+      select, button { font: inherit; background: #1f2433; color: #d8dbe4; border: 1px solid #3a4154; border-radius: 4px; padding: 4px 8px; }
+      button:hover { background: #2a3042; }
+      p { margin: 6px 0; color: #a9aebb; }
+      a { color: #8cc8ff; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Death Heatmap</h1>
+      <p>Five short levels. Arrow keys or A and D to move, Space, W or Up to jump (hold for a higher jump), R to restart, H for the heatmap.</p>
+      <div class="bar">
+        <select id="level" aria-label="Level"></select>
+        <button id="heat">Show heatmap (H)</button>
+        <button id="export">Download my deaths</button>
+        <a href="heatmap.html">Playtest report</a>
+      </div>
+      <canvas id="game"></canvas>
+      <p id="deaths"></p>
+      <p id="status"></p>
+    </main>
+    <script type="module" src="src/game.js"></script>
+  </body>
+</html>
