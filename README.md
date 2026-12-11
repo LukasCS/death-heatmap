@@ -65,13 +65,13 @@ Controls: arrow keys or A and D to move; Space, W or Up to jump (hold for higher
 ## Repeat the playtest
 
 ```
-node tools/playtest.mjs          # all versions, about 2 to 3 minutes on 4 cores
+node tools/playtest.mjs          # all versions: 100 s on 4 CPUs (laptop, Docker)
 node tools/playtest.mjs L2 4     # one level version
 node tools/heatmaps.mjs          # redraw heatmaps/
 node tools/report.mjs            # rewrite the results tables in README.md and docs/DESIGN.md
 ```
 
-The runs are seeded, so they reproduce the same numbers.
+The runs are seeded, so they reproduce the same numbers: run again on a laptop on 2026-12-11, all 14 telemetry files, the summary, the heatmaps and both results tables came out byte for byte the same.
 
 ## Check
 
@@ -80,6 +80,16 @@ node scripts/check.mjs
 ```
 
 Checks that every level version parses and can be finished by a bot with no timing error; that every telemetry file has 400 attempts and that sample attempts replay to exactly the recorded death; that every heatmap exists at the right size; that the results tables in this README and the design document match the telemetry; that the pages and modules are served; and that the game code moves the player, kills them on a spike and saves that death (run against a small stand-in for the browser).
+
+## See it run
+
+```
+python tools/see_it_run.py
+```
+
+Needs Docker, Playwright and Chrome. It runs `scripts/check.mjs` and the whole playtest again in Docker and compares the output byte for byte, then plays the game in Chrome with real key presses: the right arrow moves the player, walking on without jumping kills them on the first spike, the death is counted and saved in the browser, H shows the heatmap, Space jumps. Then the report page: 5 tables, 14 of 14 heatmap images loaded. 12 of 12 on 2026-12-11.
+
+![The game in Chrome after one death, with the heatmap shown](docs/game.png)
 
 ## Files
 
